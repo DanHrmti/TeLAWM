@@ -25,7 +25,7 @@ This repository is PyTorch-based and uses torch.compile and CUDA graphs for acce
 </h3>
 
 <p align="center">
-  <img src="assets/subgoal_viz.png" height="450">
+  <img src="assets/mosaic.gif" height="450">
 </p>
 
 > **Abstract**
@@ -103,6 +103,10 @@ The OGBench datasets are downloaded automatically on first use to `datasets/data
 
 The Te-LAWM ablations (fixed prior, single-step planning) are `agent=telawm` with the corresponding arguments; see `commands_train.sh`.
 
+<p align="center">
+  <img src="assets/telawm_flow.gif" height="300">
+</p>
+
 ## 4. Training
 
 Train agents using `train.py`. See `commands_train.sh` for the commands of every experiment in the paper, one line per task and method, with the seeds as shell variables:
@@ -122,6 +126,10 @@ Agent model checkpoints and wandb data (if enabled) are saved in `output/train/<
 Evaluate agents using `evaluate.py`. See `commands_eval.sh` for the evaluation command of every experiment in the paper.
 
 Results are saved in `output/eval/`.
+
+<p align="center">
+  <img src="assets/telawm_planning.gif" height="235">
+</p>
 
 ## 6. Repository Content Summary
 | Filename      | Description                                                       |
