@@ -16,11 +16,11 @@ This repository is PyTorch-based and uses torch.compile and CUDA graphs for acce
     <a href="https://cs.brown.edu/people/gdk/">George Konidaris</a>
   </h3>
 
-<h3 align="center">In Submission</h3>
+<h3 align="center">Preprint</h3>
 <h4 align="center">Model-Based RL in the Era of Generative World Models Workshop at RLC 2026 - Best Paper</h4>
 
 <h3 align="center">
-    <a href="">arXiv</a> •
+    <a href="https://arxiv.org/abs/2612.20272">arXiv</a> •
     <a href="https://openreview.net/forum?id=2SwshSxGPH">OpenReview (Workshop Version)</a>
 </h3>
 
